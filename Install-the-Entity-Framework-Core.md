@@ -12,4 +12,5 @@
 
 4. This command installs dotnet ef, the tool you'll use to create migrations and scaffolding.
 
-If dotnet ef is already installed, you can update it with dotnet tool update --global dotnet-ef.
+If dotnet ef is already installed, you can update it with 
+> **dotnet tool update --global dotnet-ef.**
